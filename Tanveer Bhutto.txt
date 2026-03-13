@@ -1,0 +1,232 @@
+Q1:
+Ans: when use javascript i need dom example change text on the page, add or remove elements
+Stracture:
+document.querySelctor("h1").textContent= "Hi there!";
+
+
+Q2:
+Ans: All html elements objects is called nodes. This structure is called the DOM Tree.
+
+Example:
+ 
+Document
+	html
+		body
+			h1
+				"hello"
+					
+			p	
+				"This is a paragraph"
+
+This is Dom Tree structure
+
+Explain the relationship between
+.parent
+html is parent of body
+.child
+body is child of html
+
+.sibling elements
+h1 or p  are sibling elements
+
+
+
+
+
+
+Q3:
+Ans: we do learn dom for static and dynamically
+
+Advantages of DOM
+. Allows dynamic webpage updates
+. can change html and css using javascript
+. can add or remove elements easily
+. makes websites interactive
+
+Disadvantages Without dom
+. webpages become sataic 
+. no dynamic interaction
+. no dynamic interaction
+. user experience becomes poor
+
+Difference
+with dom                        without dom
+
+dynamic websites                static websites
+interactive content             no interaction
+content can change              conatent stays fixed 
+
+real-world example
+on online shopping websites, websites, when you click "add to cart", the cart number updates instantly. This happens using dom.
+
+
+Q4:
+Ans: QuerySelector()
+
+explanation: Selects the first matching element.
+Example: document.querySelector(".box");
+
+querySelectorAll()
+
+explanation: Selects all matching elements.
+Example:documents.querySelectorAll(".box")
+
+real life example
+if a website has many product cards with class .product
+querySelector(".product") slelects only the first product
+querySelectorAll(.product")slelects all products
+
+Q5:
+Ans:(1)
+definition: Selects an element using its unique Id.
+
+Syntax
+document.getElementById("nameOfId");
+Example:
+document.getElementById("elementName");
+selecting a login button with id.
+(2)
+getElemntsByClassName()
+definition:
+selects all elements with the same class name
+syntax:documents.getElementsByClass(".ali");
+example:document.getElementsByclass(".tanveer");
+selecting al product cards.
+
+(3)getElementsByTagName()
+definition:selects elements using html tag name.
+syntax:document.getElementsByTag("header");
+document.getElementsByTag("footer");
+selectiong all paragraphs in a page.
+
+
+Q6:Difference between DOM Properties
+Ans:gets or sets html content including tags.
+element.innerHTML = "<b>Hello</b>";
+Exp:adds bold text inside an element.
+
+innerText:gets only the visible text inside an element.
+syntax:element.innerText ="hello";
+
+textContent:retuns all text content including hidden text.
+syntax: element.textContent ="hello";
+
+append()
+Adds content at the end of an element.
+sytax: element.append("New Text");
+
+
+appendChild()
+adds a new HTML elements as the last child;
+syntax: parent.appendChild (child);
+Exp: let li = document.createElement("li");
+document.qureySelector("ul").appendChild(li);
+
+part(2) MCQs
+
+Q1:
+Ans(a)
+
+Q2:
+Ans(b)
+
+Q3:
+Ans(c)
+
+Q4:
+Ans(a)
+
+Q5:
+Ans(a)
+
+Q6:
+Ans(b)
+
+Q7:
+Ans(b)
+
+Q8:
+Ans(b)
+
+Q9:
+Ans(d)
+
+Q10:
+Ans(c)
+
+
+part (3) partical tasks
+
+Task 1-Change Text
+
+<body>
+
+<p id="p">Hello World</p>
+<button onclick="changeText()">Click</button>
+
+<script>
+function changeText(){
+document.getElementById("p").innerText="Text Changed!";
+}
+</script>
+
+</body>
+
+Task 2-add list item
+
+<body>
+
+<ul id="list">
+<li>Item 1</li>
+</ul>
+
+<button onclick="addItem()">Add Item</button>
+
+<script>
+function addItem(){
+let li=document.createElement("li");
+li.innerText="New Item";
+document.getElementById("list").appendChild(li);
+}
+</script>
+
+</body>
+
+Task 3-remove list item
+
+<body>
+<ul id="list">
+<li>Item 1</li>
+<li>Item 2</li>
+</ul>
+
+<button onclick="removeItem()">Remove Item</button>
+
+<script>
+function removeItem(){
+let list=document.getElementById("list");
+list.removeChild(list.lastElementChild);
+}
+</script>
+
+</body>
+
+Task 4-replace element
+<body>
+<h1 id="heading">Old Heading</h1>
+<button onclick="replace()">Replace</button>
+
+<script>
+function replace(){
+let newHeading=document.createElement("h1");
+newHeading.innerText="New paragraph";
+
+let oldHeading=document.getElementById("heading");
+oldHeading.parentNode.replaceChild(newparagraph,oldparagraph);
+}
+</script>
+
+</body>
+
+
+
